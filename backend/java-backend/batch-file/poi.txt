@@ -4,7 +4,6 @@ Created 10/10/23 2:00 AM
 https://www.baeldung.com/java-microsoft-word-with-apache-poi
 https://www.tutorialspoint.com/apache_poi_word/index.htm
 
-
 Core class: 
 https://www.tutorialspoint.com/apache_poi_word/apache_poi_word_core_classes.htm
 
@@ -37,3 +36,12 @@ https://www.tutorialspoint.com/apache_poi_word/apache_poi_word_borders.htm
 
 Tables
 https://www.tutorialspoint.com/apache_poi_word/apache_poi_word_tables.htm
+
+
+
+
+**************************************** Excel *******************************
+https://developer.aliyun.com/article/1617806
+https://www.php.cn/faq/1692079.html
+https://www.geeksforgeeks.org/java/reading-writing-data-excel-file-using-apache-poi/
+https://www.baeldung.com/java-read-dates-excel
