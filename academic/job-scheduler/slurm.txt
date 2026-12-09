@@ -1,0 +1,6 @@
+Created 12/03/26 2:42PM
+
+https://slurm.schedmd.com/documentation.html
+https://cloud.tencent.com/developer/article/2227260
+https://blog.ronin.cloud/slurm-intro/
+https://slurm.schedmd.com/pdfs/summary.pdf
