@@ -1,68 +1,130 @@
 ## 第二章 并发编程与多线程 (Concurrent Programming and multithread)
 ### 2.2 JUC和锁
-#### 什么是AQS?()
-
-#### 如何理解AQS的实现原理?()
-
+#### 什么是AQS? 如何理解AQS的实现原理?
+https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/locks/AbstractQueuedSynchronizer.html
+https://javaguide.cn/java/concurrent/aqs.html
+https://cloud.tencent.com/developer/article/2576451
+https://cloud.tencent.com/developer/article/2652078
 #### AQS为什么要使用双向链表?()
-
-#### 什么是CAS?()
-
-#### 什么是乐观锁, 什么是悲观锁?()
-
-#### 什么是条件下会产生死锁,如何避免死锁?()
-
-#### synchronized和Lock的区别是什么?()
-
-#### 什么是可重入锁, 它的作用是什么?()
-
-#### ReentrantLock的实现原理是什么?()
-
-#### ReentrantLock的如何实现锁的公平性和非公平性的?()
-
-#### 说说你对行锁,间隙锁,临键锁的理解()
-
+https://cloud.tencent.com/developer/article/2460459
+https://developer.aliyun.com/article/1625557
+https://developer.aliyun.com/article/1320676
+#### 什么是CAS?
+https://howtodoinjava.com/java/multi-threading/compare-and-swap-cas-algorithm/
+https://www.geeksforgeeks.org/java/java-program-to-implement-cas-compare-and-swap-algorithm/
+https://cloud.tencent.com/developer/article/1110019
+https://developer.cloud.tencent.com/article/1122595
+#### 什么是乐观锁, 什么是悲观锁?(optimistic lock vs pessimistic lock)
+https://howtodoinjava.com/java/multi-threading/compare-and-swap-cas-algorithm/#1-1-pessimistic-vs-optimistic-locking
+https://javaguide.cn/java/concurrent/optimistic-lock-and-pessimistic-lock.html
+https://developer.aliyun.com/article/1245313
+https://www.baeldung.com/jpa-optimistic-locking
+https://www.geeksforgeeks.org/dbms/difference-between-pessimistic-approach-and-optimistic-approach-in-dbms/
+#### 什么是条件下会产生死锁,如何避免死锁?(what is deadlock and how to avoid it)
+https://developer.aliyun.com/article/1635636
+https://cloud.tencent.com/developer/article/2342681
+https://www.baeldung.com/cs/os-deadlock
+https://www.geeksforgeeks.org/operating-systems/introduction-of-deadlock-in-operating-system/
+https://www.baeldung.com/java-deadlock-livelock
+https://howtodoinjava.com/java/multi-threading/writing-a-deadlock-and-resolving-in-java/
+https://www.geeksforgeeks.org/java/how-to-solve-deadlock-using-threads-in-java/
+#### synchronized和Lock的区别是什么?(Difference between synchronized and lock)
+https://cloud.tencent.com/developer/article/1497476
+https://cloud.tencent.com/developer/article/2079146
+https://www.geeksforgeeks.org/java/lock-framework-vs-thread-synchronization-in-java/
+#### 什么是ReentrantLock(可重入锁), 它的作用是什么? ReentrantLock的实现原理是什么? 
+#### (What is ReentrantLock?)
+https://juejin.cn/post/7215885109967126586
+https://cloud.tencent.com/developer/article/2492303
+https://www.geeksforgeeks.org/java/reentrant-lock-in-java/
+https://www.baeldung.com/java-binary-semaphore-vs-reentrant-lock#reentrantLock
+#### ReentrantLock的如何实现锁的公平性和非公平性的?(ReentrantLock fairness)
+https://cloud.tencent.com/developer/article/1751558
+https://www.ggorantala.dev/java-reentrantlock/
+https://www.javacodegeeks.com/2023/04/java-concurrency-reentrantlock-fairness.html
+#### 说说你对行锁,间隙锁,临键锁的理解(Difference between Record Locks, Gap locks and Next-Key Lock)
+https://global.php.cn/faq/1797092072.html
+https://dev.mysql.com/doc/refman/8.4/en/innodb-locking.html
+https://dev.to/eyochen/a-straightforward-guide-for-mysql-locks-56i1
+https://developer.aliyun.com/article/1619503
 #### 如何理解Java中令人眼花缭乱的各种并发锁()
 
-#### 阻塞队列被异步消费,怎么保持顺序()
-
+#### 阻塞队列(BlockingQueue)被异步消费,怎么保持顺序
+https://blog.51cto.com/knifeedge/5469458
+https://blog.csdn.net/hekai7217/article/details/147266561
+https://www.baeldung.com/java-blocking-queue
+https://www.baeldung.com/java-concurrent-queues
+https://howtodoinjava.com/java/multi-threading/how-to-use-blockingqueue-and-threadpoolexecutor-in-java/
 #### 基于数组的阻塞队列ArrayBlockingQueue的实现原理是什么?()
+https://cloud.tencent.com/developer/article/1803567
+https://javaguide.cn/java/collection/arrayblockingqueue-source-code.html
 
 ### 2.2 多线程与线程池
 #### Thread和Runnable的区别是什么 ()
-
-#### 什么是守护线程,他有什么特点 ()
-
-#### Block和waiting两种线程状态有什么区别? ()
-
-#### 为什么启动线程不能直接调用run()方法, 调用两次start()方法会有什么后果? ()
-
-#### 谈谈你对Java线程5种状态流转原理的理解()
-
-#### 谈谈你对线程池的理解()
-
-#### java有哪些实现线程池的方式()
-
-#### 线程池是如何回收线程的()
-
-#### 线程池是如何实现线程复用的?()
-
-#### 线程池如何知道一个线程的任务已经执行完成?()
-
-#### 当任务数超过线程池的核心线程数时,如何让任务不进人队列()
-
-#### 什么是伪共享,如何避免伪共享?()
-
-#### wait和notify为什么要写在synchronized代码块中?()
-
-#### wait和sleep是否触发锁的释放及CPU资源释放?()
-
-#### volatile关键字有什么用, 它的实现原理是什么?()
-
-#### 说说你对CompletableFuture的理解()
-
+https://howtodoinjava.com/java/multi-threading/java-runnable-vs-thread/
+https://www.baeldung.com/java-runnable-vs-extending-thread
+https://cloud.tencent.com/developer/article/2342037
+#### 什么是守护线程,他有什么特点 (What is Daemon Thread?)
+https://www.baeldung.com/java-daemon-thread
+https://www.geeksforgeeks.org/java/daemon-thread-java/
+https://howtodoinjava.com/java/multi-threading/daemon-threads/
+https://www.51cto.com/article/798991.html
+#### Block和waiting两种线程状态有什么区别? (Difference between Thread block and waiting)
+https://www.javathinking.com/blog/difference-between-wait-and-blocked-thread-states/
+https://developer.aliyun.com/article/193033
+#### 为什么启动线程不能直接调用run()方法, 调用两次start()方法会有什么后果? (Thread.run() VS Thread.start(), What happened if call start() twice?)
+https://www.geeksforgeeks.org/java/difference-between-thread-start-and-thread-run-in-java/
+https://www.geeksforgeeks.org/questions/what-happens-if-start-is-called-twice-on-the-same-thread/
+https://developer.aliyun.com/article/1649952
+#### 谈谈你对Java线程5种状态流转原理的理解(Thread Lifecycle)
+https://www.baeldung.com/java-thread-lifecycle
+https://www.geeksforgeeks.org/java/lifecycle-and-states-of-a-thread-in-java/
+https://cloud.tencent.com/developer/article/2195599
+#### 谈谈你对线程池的理解(What is Thread Pool)
+https://www.geeksforgeeks.org/java/thread-pools-java/
+https://www.baeldung.com/thread-pool-java-and-guava
+#### java有哪些实现线程池的方式(How to implement thread pool in java)
+https://cloud.tencent.com/developer/article/2425754
+https://cloud.tencent.com/developer/article/2724327
+#### 线程池是如何回收线程的(Thread Pool Recycle)
+https://cloud.tencent.com/developer/article/1738929
+https://cloud.tencent.com/developer/article/2320467
+https://dzone.com/articles/recycle-the-threads-and-save-the-resources-with-th
+#### 线程池是如何实现线程复用的?(How thread pool reuse thread)
+https://cloud.tencent.com/developer/article/1652672
+https://cloud.tencent.com/developer/article/2026971
+https://developer.aliyun.com/article/1687458
+#### 线程池如何知道一个线程的任务已经执行完成?(How to Detect Completion of Thread Pool Tasks?)
+https://cloud.tencent.com/developer/article/1967915
+https://www.baeldung.com/java-executor-wait-for-threads
+#### 当任务数超过线程池的核心线程数时,如何让任务不进入队列(Direct Handoff in Thread pool)
+https://cloud.tencent.com/developer/article/2281027
+https://www.cnblogs.com/myf008/p/18267326
+https://howtodoinjava.com/java/collections/synchronousqueue-class/#4-synchronousqueue-in-thread-pools
+https://www.baeldung.com/java-synchronous-queue
+https://www.baeldung.com/java-executors-cached-fixed-threadpool
+#### 什么是伪共享,如何避免伪共享?(What is false sharing and how to avoid it?)
+https://cloud.tencent.com/developer/article/2197858
+https://www.baeldung.com/java-false-sharing-contended
+https://docs.kernel.org/kernel-hacking/false-sharing.html
+#### wait和notify为什么要写在synchronized代码块中?(Why wait() and notify() requires synchronize?)
+https://developer.aliyun.com/article/1023568
+https://developer.cloud.tencent.com/article/1997223
+https://www.baeldung.com/java-wait-necessary-synchronization
+#### wait和sleep是否触发锁的释放及CPU资源释放?(Difference Between Wait and Sleep)
+https://www.baeldung.com/java-wait-and-sleep
+https://www.geeksforgeeks.org/java/difference-between-wait-and-sleep-in-java/
+#### volatile关键字有什么用, 它的实现原理是什么?(Java volatile Keyword)
+https://www.baeldung.com/java-volatile
+https://www.w3schools.com/java/ref_keyword_volatile.asp
+#### 说说你对CompletableFuture的理解(What is CompletableFuture?)
+https://www.baeldung.com/java-completablefuture-threadpool
+https://javaguide.cn/java/concurrent/completablefuture-intro.html
+https://www.geeksforgeeks.org/java/completablefuture-in-java/
 #### 谈谈你对ThreadLocal实现原理的理解()
-
+https://www.baeldung.com/java-threadlocal
+https://howtodoinjava.com/java/multi-threading/when-and-how-to-use-thread-local-variables/
+https://www.geeksforgeeks.org/java/java-lang-threadlocal-class-java/
 #### CountDownLatch对CyclicBarrier有什么区别?()
 
 #### 谈谈你对Happen-Before的理解()
