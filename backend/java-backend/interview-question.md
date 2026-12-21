@@ -60,7 +60,7 @@ https://cloud.tencent.com/developer/article/1803567
 https://javaguide.cn/java/collection/arrayblockingqueue-source-code.html
 
 ### 2.2 多线程与线程池
-#### Thread和Runnable的区别是什么 ()
+#### Thread和Runnable的区别是什么 (Difference between Thread and Runnable)
 https://howtodoinjava.com/java/multi-threading/java-runnable-vs-thread/
 https://www.baeldung.com/java-runnable-vs-extending-thread
 https://cloud.tencent.com/developer/article/2342037
@@ -121,14 +121,20 @@ https://www.w3schools.com/java/ref_keyword_volatile.asp
 https://www.baeldung.com/java-completablefuture-threadpool
 https://javaguide.cn/java/concurrent/completablefuture-intro.html
 https://www.geeksforgeeks.org/java/completablefuture-in-java/
-#### 谈谈你对ThreadLocal实现原理的理解()
+#### 谈谈你对ThreadLocal实现原理的理解(What is ThreadLocal?)
 https://www.baeldung.com/java-threadlocal
 https://howtodoinjava.com/java/multi-threading/when-and-how-to-use-thread-local-variables/
 https://www.geeksforgeeks.org/java/java-lang-threadlocal-class-java/
-#### CountDownLatch对CyclicBarrier有什么区别?()
-
-#### 谈谈你对Happen-Before的理解()
-
+#### CountDownLatch对CyclicBarrier有什么区别?(Difference between CyclicBarrier and CountDownLatch)
+https://www.baeldung.com/java-cyclicbarrier-countdownlatch
+https://www.geeksforgeeks.org/java/difference-between-countdownlatch-and-cyclicbarrier-in-java/
+https://www.javathinking.com/blog/java-cyclicbarrier-vs-countdownlatch/
+https://www.tutorialspoint.com/article/difference-between-countdownlatch-and-cyclicbarrier-in-java-concurrency
+https://cloud.tencent.com/developer/article/1703081
+#### 谈谈你对Happen-Before的理解(What is Happen-Before?)
+https://www.geeksforgeeks.org/java/happens-before-relationship-in-java/
+https://www.baeldung.com/java-volatile#happens-before
+https://cloud.tencent.com/developer/article/1734515
 ### 2.3 线程安全
 #### 谈谈你对线程安全的理解 (What is Thread Safe)
 https://www.baeldung.com/java-thread-safety
