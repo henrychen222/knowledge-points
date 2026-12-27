@@ -1,5 +1,5 @@
 ## 第二章 并发编程与多线程 (Concurrent Programming and multithread)
-### 2.2 JUC和锁
+### 2.1 JUC和锁
 #### 什么是AQS? 如何理解AQS的实现原理?
 https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/locks/AbstractQueuedSynchronizer.html
 https://javaguide.cn/java/concurrent/aqs.html
@@ -155,6 +155,81 @@ https://developer.aliyun.com/article/786126
 https://www.baeldung.com/java-memory-leaks#7-using-threadlocals
 https://cloud.tencent.com/developer/article/2355282
 https://cloud.tencent.com/developer/article/2560499
+
+## 第三章 集合原理
+### 3.2 HashMap
+#### 单线程下HashMap工作原理是什么()
+
+#### HashMap是如何解决Hash冲突的()
+
+#### HashMap什么时候扩容, 如何自动扩容()
+
+#### 为何HashMap会产生死循环()
+
+#### HashMap和TreeMap的区别()
+
+#### 为什么ConcurrentHashMap的Key不允许为null()
+
+#### 谈谈你对ConcurrentHashMap地底层原理的理解()
+
+#### ConcurrentHashMap是如何保持线程安全的()
+
+## 第四章 JVM原理
+### 4.1 JVM介绍(JVM introduction)
+#### 如何理解java虚拟机, 它的结构是如何设计的(What is JVM)
+https://javaguide.cn/java/jvm/jvm-intro.html
+https://developer.aliyun.com/article/1172237
+https://www.geeksforgeeks.org/java/how-jvm-works-jvm-architecture/
+#### 什么是双亲委派机制 (JVM Parent Delegation)
+https://javaguide.cn/java/jvm/jvm-intro.html
+https://www.mentornxt.com/learn/java/jvm-internals/jvm-class-loading/parent-delegation
+### 4.2 内存管理(Memory)
+#### JVM如何判断一个对象可以被回收(how JVM judge an object is dead and can be recycle?)
+https://www.baeldung.com/java-gc-cyclic-references
+https://javaguide.cn/java/jvm/jvm-garbage-collection.html
+#### 谈谈你对JVM中主要GC算法的理解(JVM Garbage Collectors)
+https://javaguide.cn/java/jvm/jvm-garbage-collection.html
+https://howtodoinjava.com/java/garbage-collection/revisiting-memory-management-and-garbage-collection-mechanisms-in-java/
+https://www.baeldung.com/jvm-garbage-collectors
+#### JVM分代年龄为什么是15次(Why JVM generations age is 15?)
+https://blog.51cto.com/u_2325151/9293221
+https://www.javathinking.com/blog/java-heap-terminology-young-old-and-permanent-generations/#3-1-tenuring-threshold-and-promotion
+#### JVM为什么使用元空间替换永久代(Why JVM use Metaspace to replace PermGen?)
+https://www.baeldung.com/java-permgen-metaspace
+https://www.51cto.com/article/757133.html
+
+## 第六章 设计模式(Design Pattern)
+### 6.1 单列模式(Singleton Pattern)
+#### 在Java中实现单列模式有哪些方法(Implement Thread safe singleton in Java)
+https://cloud.tencent.com/developer/article/1535893
+https://www.geeksforgeeks.org/system-design/singleton-design-pattern/
+https://www.baeldung.com/java-implement-thread-safe-singleton
+https://www.javathinking.com/blog/how-to-implement-a-thread-safe-singleton-in-java/
+#### 哪些情况下的单列对象可能会被破坏(Different ways to break a singleton pattern)
+https://www.geeksforgeeks.org/java/prevent-singleton-pattern-reflection-serialization-cloning/
+https://www.javathinking.com/blog/what-are-the-different-ways-we-can-break-a-singleton-pattern-in-java/
+https://www.baeldung.com/java-patterns-singleton-cons
+https://developer.aliyun.com/article/1320459
+#### 在DCL单列写法中,为什么主要做两次检查(Double-Checked Locking with Singleton)
+https://www.javathinking.com/blog/double-checked-locking-with-singleton/
+https://cloud.tencent.com/developer/article/2506153
+https://www.baeldung.com/java-singleton-double-checked-locking
+#### 哪些场景不适合使用单列模式(Drawbacks of the Singleton Design Pattern)
+https://www.baeldung.com/java-patterns-singleton-cons
+https://www.javathinking.com/blog/drawbacks-of-the-singleton-design-pattern/
+### 6.2 代理模式(Proxy Pattern)
+#### 什么是代理,为什么要用动态代理(What is Proxy, why we need dynamic proxy?)
+https://refactoring.guru/design-patterns/proxy
+https://www.baeldung.com/java-proxy-pattern
+https://www.baeldung.com/java-dynamic-proxies
+#### JDK动态代理为什么只能代理有接口的类(why dynamic proxy only supports interfaces?)
+https://www.baeldung.com/jdk-com-sun-proxy
+https://www.baeldung.com/java-dynamic-proxies
+https://developer.aliyun.com/article/1023114
+### 6.3 责任链模式(Chain of Responsibility)
+https://refactoring.guru/design-patterns/chain-of-responsibility
+https://www.baeldung.com/chain-of-responsibility-pattern
+https://www.geeksforgeeks.org/system-design/chain-responsibility-design-pattern/
 
 ## 第九章 分布式与微服务 (Distributed System & Microservice)
 ### 9.4 分布式事务 (Distributed Transaction)
